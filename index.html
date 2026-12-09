@@ -154,6 +154,15 @@ h3{font-size:22px;line-height:1.2}
 h4{font-size:17px;line-height:1.25;font-weight:700}
 p{margin:0}
 .lead{font-size:19px;line-height:1.5;color:var(--ink-2)}
+.demo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:860px;margin:0 auto}
+.demo-item{display:flex;align-items:center;gap:14px;padding:14px 16px;background:#fff;border:1px solid var(--line);border-radius:14px;color:var(--ink);font-weight:600;transition:border-color .15s,transform .15s}
+.demo-item:hover{border-color:var(--primary);transform:translateY(-1px)}
+.demo-item svg{width:22px;height:22px;color:var(--primary);flex:none}
+.demo-num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--primary);color:#fff;display:grid;place-items:center;font-size:14px}
+.demo-txt{flex:1;min-width:0}
+.demo-mas{text-align:center;margin-top:28px}
+.demo-mas a{color:var(--primary);font-weight:600}
+@media (max-width:640px){.demo-grid{grid-template-columns:1fr}}
 .section-head{max-width:680px;margin-bottom:48px;display:flex;flex-direction:column;gap:16px}
 .section-head.center{margin-left:auto;margin-right:auto;text-align:center;align-items:center}
 
@@ -1065,6 +1074,33 @@ html{scroll-behavior:smooth}
 </section>
 
 <!-- ===== FAQ ===== -->
+<!-- ===== DEMO EN VIDEO ===== -->
+<section class="section demo" id="demo">
+  <div class="wrap">
+    <div class="section-head center">
+      <span class="eyebrow"><span class="dot"></span>Demo en video</span>
+      <h2>Mira cómo se usa Quwi</h2>
+      <p class="lead">Videos de menos de un minuto, paso a paso, en el orden en que los vas a necesitar.</p>
+    </div>
+    <div class="demo-grid">
+      <a class="demo-item" href="https://www.youtube.com/shorts/E-CR6z_cINM" target="_blank" rel="noopener noreferrer"><span class="demo-num">1</span><span class="demo-txt">Crea tu cuenta gratis</span><i data-lucide="play-circle"></i></a>
+      <a class="demo-item" href="https://www.youtube.com/shorts/LYR6QYbrKSI" target="_blank" rel="noopener noreferrer"><span class="demo-num">2</span><span class="demo-txt">Registra tu primera granja</span><i data-lucide="play-circle"></i></a>
+      <a class="demo-item" href="https://www.youtube.com/shorts/h7AM0mf-VDM" target="_blank" rel="noopener noreferrer"><span class="demo-num">3</span><span class="demo-txt">Registra tu galpón y tus pozas</span><i data-lucide="play-circle"></i></a>
+      <a class="demo-item" href="https://www.youtube.com/shorts/xwNqWSENB48" target="_blank" rel="noopener noreferrer"><span class="demo-num">4</span><span class="demo-txt">Registra tu primer cuy</span><i data-lucide="play-circle"></i></a>
+      <a class="demo-item" href="https://www.youtube.com/shorts/INDvwqYgU8Y" target="_blank" rel="noopener noreferrer"><span class="demo-num">5</span><span class="demo-txt">Registra el peso de tus cuyes</span><i data-lucide="play-circle"></i></a>
+      <a class="demo-item" href="https://www.youtube.com/shorts/h5Tp_UtNuDU" target="_blank" rel="noopener noreferrer"><span class="demo-num">6</span><span class="demo-txt">Registra celo y cruce</span><i data-lucide="play-circle"></i></a>
+      <a class="demo-item" href="https://www.youtube.com/shorts/8jKEm0g4K-Q" target="_blank" rel="noopener noreferrer"><span class="demo-num">7</span><span class="demo-txt">Registra un nacimiento</span><i data-lucide="play-circle"></i></a>
+      <a class="demo-item" href="https://www.youtube.com/shorts/cGsrwtUZpR4" target="_blank" rel="noopener noreferrer"><span class="demo-num">8</span><span class="demo-txt">Registra el destete</span><i data-lucide="play-circle"></i></a>
+      <a class="demo-item" href="https://www.youtube.com/shorts/__5UCFGrweo" target="_blank" rel="noopener noreferrer"><span class="demo-num">9</span><span class="demo-txt">Traslada cuyes de poza</span><i data-lucide="play-circle"></i></a>
+      <a class="demo-item" href="https://www.youtube.com/shorts/Sf3O_GdHvm8" target="_blank" rel="noopener noreferrer"><span class="demo-num">10</span><span class="demo-txt">Registra la venta de tus cuyes</span><i data-lucide="play-circle"></i></a>
+      <a class="demo-item" href="https://www.youtube.com/shorts/gylgkcHlaTQ" target="_blank" rel="noopener noreferrer"><span class="demo-num">11</span><span class="demo-txt">Registra tratamientos y muertes</span><i data-lucide="play-circle"></i></a>
+      <a class="demo-item" href="https://www.youtube.com/shorts/O-QXAN0B73Y" target="_blank" rel="noopener noreferrer"><span class="demo-num">12</span><span class="demo-txt">Alertas: que no se te pase ninguna fecha</span><i data-lucide="play-circle"></i></a>
+      <a class="demo-item" href="https://www.youtube.com/shorts/C0GzK_HIjUs" target="_blank" rel="noopener noreferrer"><span class="demo-num">13</span><span class="demo-txt">Las estadísticas de tu granja</span><i data-lucide="play-circle"></i></a>
+    </div>
+    <p class="demo-mas"><a href="https://www.youtube.com/@quwi.app.gestion/shorts" target="_blank" rel="noopener noreferrer">Ver todos los videos en YouTube</a></p>
+  </div>
+</section>
+
 <section class="section faq" id="faq">
   <div class="wrap">
     <div class="faq-grid">
@@ -1116,7 +1152,7 @@ html{scroll-behavior:smooth}
             </svg>
             <span class="g-txt"><small>Descarga gratis en</small><b>Google Play</b></span>
           </a>
-          <a href="#" class="btn lg ghost-light"><i data-lucide="play-circle" class="icon-l"></i>Ver demo en video</a>
+          <a href="#demo" class="btn lg ghost-light"><i data-lucide="play-circle" class="icon-l"></i>Ver demo en video</a>
         </div>
       </div>
       <div class="cuy">
@@ -1139,7 +1175,7 @@ html{scroll-behavior:smooth}
         <div class="socials">
           <a href="https://www.facebook.com/profile.php?id=61590884367605" aria-label="Facebook" rel="noopener noreferrer"><i data-lucide="facebook"></i></a>
           <a href="#" aria-label="Instagram" rel="noopener noreferrer"><i data-lucide="instagram"></i></a>
-          <a href="https://www.youtube.com/@quwi.app.gestion" aria-label="YouTube" rel="noopener noreferrer"><i data-lucide="youtube"></i></a>
+          <a href="https://www.youtube.com/@quwi.app.gestion/shorts" aria-label="YouTube" rel="noopener noreferrer"><i data-lucide="youtube"></i></a>
           <a href="https://www.tiktok.com/@quwi.app.gestion" aria-label="TikTok" rel="noopener noreferrer"><i data-lucide="music-2"></i></a>
         </div>
       </div>
